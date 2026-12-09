@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "faster-whisper>=1.2.1",
-    "ollama>=0.6.1",
+    "ollama>=0.6.5",
     "python-dotenv>=1.2.2",
     "sounddevice>=0.5.3",
     "soundfile>=0.13.1",
