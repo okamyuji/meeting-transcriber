@@ -10,16 +10,16 @@ dependencies = [
     "python-dotenv>=1.2.2",
     "sounddevice>=0.5.3",
     "soundfile>=0.13.1",
-    "tqdm>=4.67.1",
+    "tqdm>=4.70.2",
 ]
 
 [dependency-groups]
 dev = [
-    "mypy>=1.19.0",
+    "mypy>=2.5.0",
     "pre-commit>=4.5.0",
     "pytest>=9.0.3",
     "pytest-cov>=7.0.0",
-    "ruff>=0.17.7",
+    "ruff>=0.17.8",
     "types-tqdm>=4.70.0.20261204",
 ]
 
